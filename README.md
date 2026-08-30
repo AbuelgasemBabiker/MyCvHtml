@@ -4,4 +4,4 @@ This is my first HTML project.
 
 ## Project URL
 
-[View Project]([https://username.github.io/my-project/](https://abuelgasembabiker.github.io/MyCvHtml/))
+[View Project]https://abuelgasembabiker.github.io/MyCvHtml/
